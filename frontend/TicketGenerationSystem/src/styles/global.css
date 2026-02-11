@@ -1,0 +1,260 @@
+.page-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff7f0, #ffffff);
+}
+
+.soft-card {
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  border: none;
+}
+
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Enhanced Table Styling */
+.ant-table {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu",
+    "Cantarell", sans-serif;
+}
+
+.ant-table-thead > tr > th {
+  background: linear-gradient(135deg, #f5f7fa, #f0f2f5) !important;
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #394151 !important;
+  border-bottom: 2px solid #e4e8ec !important;
+  padding: 16px 12px !important;
+  transition: all 0.3s ease;
+}
+
+.ant-table-thead > tr > th:hover {
+  background: linear-gradient(135deg, #eff2f7, #eaecf0) !important;
+}
+
+.ant-table-tbody > tr {
+  transition: all 0.2s ease;
+}
+
+.ant-table-tbody > tr:hover > td {
+  background-color: #fafbfc !important;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+.ant-table-tbody > tr > td {
+  padding: 14px 12px !important;
+  font-size: 14px;
+  color: #1a2332;
+  font-weight: 500;
+  border-bottom: 1px solid #f0f2f5 !important;
+  vertical-align: middle;
+}
+
+.ant-table-tbody > tr > td strong {
+  color: #0d1b2a;
+  font-weight: 700;
+}
+
+.ant-table-cell {
+  line-height: 1.6;
+}
+
+/* Pagination Styling */
+.ant-pagination {
+  margin-top: 20px !important;
+}
+
+.ant-pagination-item {
+  border-radius: 6px !important;
+  border: 1px solid #d9d9d9 !important;
+  min-width: 32px;
+  height: 32px;
+  line-height: 30px;
+  font-weight: 500;
+}
+
+.ant-pagination-item:hover {
+  border-color: #4096ff !important;
+  color: #4096ff !important;
+}
+
+.ant-pagination-item-active {
+  background: linear-gradient(135deg, #4096ff, #1677dd) !important;
+  border-color: #1677dd !important;
+}
+
+.ant-pagination-item-active a {
+  color: white !important;
+}
+
+/* Tag Styling */
+.ant-tag {
+  border-radius: 8px;
+  padding: 4px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  border: none;
+}
+
+.ant-tag-blue {
+  background-color: #e6f4ff !important;
+  color: #0050b3 !important;
+}
+
+/* Loading State */
+.ant-spin-spinning {
+  color: #4096ff !important;
+}
+
+/* Empty State */
+.ant-empty-description {
+  color: #8c8c8c;
+  font-size: 14px;
+}
+
+/* Descriptions Component */
+.ant-descriptions {
+  background-color: #fafbfc;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.ant-descriptions-item {
+  padding: 12px 8px !important;
+  border-bottom: 1px solid #f0f2f5 !important;
+}
+
+.ant-descriptions-item:last-child {
+  border-bottom: none !important;
+}
+
+.ant-descriptions-item-label {
+  font-weight: 700;
+  color: #7a8b99;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+  background-color: #f5f7fa;
+  padding: 12px 8px !important;
+  border-radius: 4px;
+}
+
+.ant-descriptions-item-content {
+  color: #1a2332;
+  font-weight: 600;
+  padding: 12px 8px !important;
+}
+
+/* Card Enhancement */
+.ant-card {
+  border-radius: 12px !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08) !important;
+  border: 1px solid rgba(224, 228, 235, 0.5) !important;
+  transition: all 0.3s ease;
+}
+
+.ant-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1) !important;
+}
+
+.ant-card-head {
+  background: linear-gradient(135deg, #f9fafb, #f5f7fa) !important;
+  border-radius: 12px 12px 0 0 !important;
+  border-bottom: 1px solid #e4e8ec !important;
+  padding: 16px !important;
+}
+
+.ant-card-head-title {
+  font-weight: 700;
+  color: #0d1b2a;
+  font-size: 15px;
+}
+
+.ant-card-body {
+  padding: 20px !important;
+}
+
+/* Tabs Styling */
+.ant-tabs-tab {
+  font-weight: 500;
+  font-size: 14px;
+  color: #7a8b99;
+  border-radius: 8px 8px 0 0 !important;
+  transition: all 0.2s ease;
+}
+
+.ant-tabs-tab:hover {
+  color: #4096ff !important;
+}
+
+.ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: #1677dd !important;
+  font-weight: 600;
+}
+
+.ant-tabs-ink-bar {
+  background: linear-gradient(90deg, #4096ff, #1677dd) !important;
+  height: 3px !important;
+}
+
+/* Typography Enhancement */
+.ant-typography {
+  color: #1a2332;
+}
+
+.ant-typography-title {
+  color: #0d1b2a !important;
+  font-weight: 700 !important;
+}
+
+.ant-typography-text {
+  color: #1a2332;
+}
+
+/* List Item Styling */
+.ant-list-item {
+  padding: 0 !important;
+  border-bottom: none !important;
+}
+
+.ant-list-empty-text-description {
+  color: #8c8c8c;
+}
+
+/* Responsive improvements */
+@media (max-width: 768px) {
+  .ant-table-thead > tr > th {
+    font-size: 12px;
+    padding: 12px 8px !important;
+  }
+
+  .ant-table-tbody > tr > td {
+    padding: 12px 8px !important;
+    font-size: 13px;
+  }
+
+  .ant-card-head {
+    padding: 12px !important;
+  }
+
+  .ant-card-body {
+    padding: 16px !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .ant-table-thead > tr > th {
+    font-size: 11px;
+  }
+
+  .ant-tag {
+    padding: 2px 8px;
+    font-size: 11px;
+  }
+}
